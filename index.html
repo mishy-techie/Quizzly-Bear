@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quizzly Bear: Bear with me, it’s trivia!</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@700;900&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1 class="ch">Quizzly Bear</h1>
+<p class="tag">Bear with me… it’s trivia! 🍯</p>
+
+<details class="set w"><summary class="ch">⚙️ Settings <span class="hint">theme, sound</span></summary>
+<div class="bar"><button class="pill" id="themeBtn">🌙 Dark</button><button class="pill" id="soundBtn">🔊 Sound on</button></div>
+</details>
+
+<section id="menu" class="w" style="display:flex;flex-direction:column;gap:12px">
+  <div class="label ch">🎮 Pick a topic</div>
+  <div class="topics" id="topics"></div>
+</section>
+
+<section id="game" class="w hide" style="flex-direction:column;gap:12px">
+  <div class="hud">
+    <div><b id="qn">1/8</b>Question</div>
+    <div><b id="sc">0</b>Score</div>
+    <div><b id="stk">0</b>Streak 🔥</div>
+  </div>
+  <div class="tb"><div id="fill"></div></div>
+  <div class="host"><div id="bear" aria-hidden="true">🐻</div><div id="say" aria-live="polite"></div></div>
+  <div class="qcard ch" id="q"></div>
+  <div class="ans" id="ans"></div>
+  <div class="row">
+    <button class="pill" id="l50">🐟 Fish 50/50</button>
+    <button class="pill" id="lt">🍯 Honey +8s</button>
+  </div>
+  <div id="fact" aria-live="polite"></div>
+  <div class="row"><button class="go hide" id="next">Next ➜</button></div>
+</section>
+
+<section id="end" class="w hide">
+  <div class="big" id="eb"></div>
+  <div class="rank" id="er"></div>
+  <p id="ep"></p>
+  <div class="row"><button class="go" id="again">Play again</button><button class="pill" id="menuBtn">🐾 Pick another topic</button></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
